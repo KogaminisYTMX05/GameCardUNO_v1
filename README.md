@@ -1,4 +1,4 @@
-## GameCardUNO v1.1 (Actualizado el día 17/03/2026)
+## GameCardUNO v1.1 (Actualizado el día 09/03/2026)
 
 Este juego consiste en un enfrentamiento entre la CPU y el jugador, de donde tienes que seleccionar una carta adecuada en la mesa y asi consecutivamente, el jugador que se quede sin cartas, es el ganador.
 
